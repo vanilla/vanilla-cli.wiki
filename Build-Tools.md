@@ -55,3 +55,18 @@ addonfoldername
          |--some-file.gif
 ```
 
+### Legacy
+> __Notice__: This build process is deprecated and only exists to support legacy addons. New projects should use the latest numbered build process.
+
+This build process will attempt to find the tasks `build` and `watch` tasks by:
+1. Checking if any `npm scripts` exists named `build` or `watch` and running those.
+2. Then checking and running any of the following if they exist. You can have multiple of these
+- `gulp default`, `gulp build`, or `gulp watch` tasks.
+- `grunt default`, `grunt build`, or `grunt watch` tasks
+- If a Gemfile exists, try to build ruby-sass with [Compass](https://github.com/Compass/compass) using `compass compile` or `compass watch`
+
+This legacy build process will also create an empty `bower_components` if a `bower.json` file exists and the folder does not. This is to prevent certain build process from crashing even if you have no bower components.
+
+This process will **not** install your `node_modules` or `bower_components` for you. You are responsible for those yourself and they can normally be handled by running `yarn install`.
+
+If there are major issues with a legacy build process consider converting it to one of the new built in ones.
