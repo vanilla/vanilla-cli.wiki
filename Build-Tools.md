@@ -1,0 +1,54 @@
+# vanilla build
+
+## Overview
+
+### Usage
+`vanilla build [<options>]`
+
+### Options
+
+#### `--process [process_version]`
+Select the build process you wish to use. This will override any other method of settings the `buildProcessVersion`. See [processes](#build-processes) for information about the different built processes.
+
+#### `--watch`
+Run the build process in watch mode. This will listen for changes in your code and recompile the parts that have changed. It spawns a local server meant to hook into the [livereload](http://livereload.com/extensions/) browser extension for [Chrome](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/livereload/), and [Safari](http://livereload.com/extensions/). This is officially supported by the `1.0` build process only. It may also work with the `legacy` build process if the theme supports it.
+
+#### `--verbose`
+Log additional output to stdout. This is helpful for finding out what might be wrong in your build process and outlines each step as they occur.
+
+#### `--reset`
+This tool has its own javascript dependencies that it relies on to function properly. Some of these are native modules and may require recompilation if your OS or Node.js installation get upgraded. This flags clears all cached modules and reinstall/recompiles them. The tool will attempt to do this automatically if necessary, but this command can be useful for fixing dependency related issues.
+
+## Processes
+This tool contains multiple build process. All new projects should use the latest numbered version. 
+
+#### Process Versioning
+The build processes use [semantic versioning](http://semver.org/). To summarize:
+
+- **MAJOR** version when you make incompatible API changes,
+- **MINOR** version when you add functionality in a backwards-compatible manner, and
+- **PATCH** version when you make backwards-compatible bug fixes.
+
+
+### 1.0
+
+This is the primary build process. It is based on the build tool [gulp](http://gulpjs.com/) It builds stylesheets using [node-sass](https://github.com/sass/node-sass), bundles javascript with [webpack](https://github.com/webpack/webpack) and [babel](https://babeljs.io/), and compresses image assets.
+
+This build process relies on the addon having the following structure for its source files:
+
+```
+addonfoldername
+|--src
+   |--js
+      |--entry.js
+      |--another-file.js
+   |--scss
+      |--some-entry-file.scss
+      |--_not-an-entry-file.scss
+   |--images
+      |--some-image.jpg
+      |--another-image.png
+      |--vector-format.svg
+      |--folder
+         |--some-file.gif
+```
