@@ -9,4 +9,4 @@ as well as full front-end build tooling for vanilla addons.
 - [vanilla addon-json]()
 - [vanilla addon-cache]()
 - [vanilla addon-doctor]()
-- [vanilla build]()
+- [vanilla build](https://github.com/vanilla/vanilla-cli/wiki/Build-Tools)
