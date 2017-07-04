@@ -8,6 +8,8 @@ Current functionalities include:
 
 ## Getting Started
 
+Check the project's [README](https://github.com/vanilla/vanilla-cli/blob/master/README.md) for installation instructions.
+
 ## Commands
 
 - [vanilla addon-json]()
