@@ -2,6 +2,12 @@
 
 ## Overview
 
+Both the core of Vanilla and its many addons often have their own tools to build their frontend dependencies. Normally these tools bundle, concatenate, and/or minify the javascript and styles, compress images and other assets, and may include a CSS authoring tool such as [Sass](http://sass-lang.com/) or [Less](http://lesscss.org/). Many of these build toolchains accomplish the same objective but in different ways.
+
+The build tool aims to provide a consistant experience to building a frontend assets for vanilla (js/css/images). By default it will check your project for an existing build process and attempt to hook into that, but it provides its own mature, well tested build processes as well.
+
+You can choose which build process to use by defining a `buildProcessVersion` in your project's [addon.json](http://docs.vanillaforums.com/developer) file and settings it to a valid build process version. Currently valid versions are `1.0` and `legacy`
+
 ### Usage
 `vanilla build [<options>]`
 
@@ -57,6 +63,10 @@ addonfoldername
 
 ### Legacy
 > __Notice__: This build process is deprecated and only exists to support legacy addons. New projects should use the latest numbered build process.
+
+> __Notice__: This process requires you to install a projects dependencies in its own folder before it is run. Install them with `yarn install` before preceding. 
+
+**This build process is not a magic bullet. It will not fix a broken legacy build process. It is only a wrapper around an existing one.**
 
 This build process will attempt to find the tasks `build` and `watch` tasks by:
 1. Checking if any `npm scripts` exists named `build` or `watch` and running those.
