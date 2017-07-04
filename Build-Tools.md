@@ -64,7 +64,7 @@ addonfoldername
 ### Legacy
 > __Notice__: This build process is deprecated and only exists to support legacy addons. New projects should use the latest numbered build process.
 
-> __Notice__: This process requires you to install a projects dependencies in its own folder before it is run. Install them with `yarn install` before preceding. 
+> __Notice__: This process requires you to install a projects dependencies in its own folder before it is run. Install them with `yarn install` before proceding. 
 
 **This build process is not a magic bullet. It will not fix a broken legacy build process. It is only a wrapper around an existing one.**
 
