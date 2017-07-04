@@ -2,9 +2,9 @@ This tool is used to make various tasks easier for developers working on Vanilla
 
 Current functionalities include:
 
-Building frontend assets (scripts, stylesheets, and images)
-Generating cache files for addons
-Converting addons' info arrays to json
+- Building frontend assets (scripts, stylesheets, and images)
+- Generating cache files for addons
+- Converting addons' info arrays to json
 
 ## Getting Started
 
