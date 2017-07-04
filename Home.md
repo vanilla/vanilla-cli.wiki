@@ -1,6 +1,10 @@
-This tool is used to execute various Vanilla Forums related commands during local development.
-Current functionalities include addon-related utilities such as cache regeneration and conversion,
-as well as full front-end build tooling for vanilla addons.
+This tool is used to make various tasks easier for developers working on Vanilla Forums core or addons.
+
+Current functionalities include:
+
+Building frontend assets (scripts, stylesheets, and images)
+Generating cache files for addons
+Converting addons' info arrays to json
 
 ## Getting Started
 
@@ -10,3 +14,5 @@ as well as full front-end build tooling for vanilla addons.
 - [vanilla addon-cache]()
 - [vanilla addon-doctor]()
 - [vanilla build](https://github.com/vanilla/vanilla-cli/wiki/Build-Tools)
+
+> The build tool aims to provide a consistant experience to building a frontend assets for vanilla (js/css/images). By default it will check your project for an existing build process and attempt to hook into that, but it provides its own mature, well tested build processes as well.
