@@ -2,6 +2,8 @@
 
 ## Overview
 
+> **Notice:** This part of the `vanilla-cli` has non-php dependencies. See [installing node.js and yarn](https://github.com/vanilla/vanilla-cli/wiki/Node.js-Processes) for installation instructions.
+
 Both the core of Vanilla and its many addons often have their own tools to build their frontend dependencies. Normally these tools bundle, concatenate, and/or minify the javascript and styles, compress images and other assets, and may include a CSS authoring tool such as [Sass](http://sass-lang.com/) or [Less](http://lesscss.org/). Many of these build toolchains accomplish the same objective but in different ways.
 
 The build tool aims to provide a consistant experience to building a frontend assets for vanilla (js/css/images). By default it will check your project for an existing build process and attempt to hook into that, but it provides its own mature, well tested build processes as well.
