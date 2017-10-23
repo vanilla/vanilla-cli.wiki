@@ -44,8 +44,6 @@ This is the primary build process. It is based on the build tool [gulp](http://g
 
 This build process relies on the addon having the following structure for its source files:
 
-> **Note:** Javascript is **not** concatenated in this build process. It is bundled using [ES6 modules](https://hacks.mozilla.org/2015/08/es6-in-depth-modules/) and a module bundler. This means that all javascript that you use must be explicitly imported. This means using [npm modules](http://npmjs.com) and not [bower](https://bower.io/). [Bower is deprecated](https://github.com/bower/bower/issues/2298) and the creators recommend using webpack and yarn instead.
-
 ```
 addonfoldername
 |--src
@@ -56,6 +54,8 @@ addonfoldername
       |--some-entry-file.scss
       |--_not-an-entry-file.scss
 ```
+
+> **Note:** Javascript is **not** concatenated in this build process. It is bundled using [ES6 modules](https://hacks.mozilla.org/2015/08/es6-in-depth-modules/) and a module bundler. This means that all javascript that you use must be explicitly imported. This means using [npm modules](http://npmjs.com) and not [bower](https://bower.io/). [Bower is deprecated](https://github.com/bower/bower/issues/2298) and the creators recommend using webpack and yarn instead.
 
 ### Legacy
 > __Notice__: This build process is deprecated and only exists to support legacy addons. New projects should use the latest numbered build process.
