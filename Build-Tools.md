@@ -50,17 +50,11 @@ This build process relies on the addon having the following structure for its so
 addonfoldername
 |--src
    |--js
-      |--entry.js
+      |--index.js
       |--another-file.js
    |--scss
       |--some-entry-file.scss
       |--_not-an-entry-file.scss
-   |--images
-      |--some-image.jpg
-      |--another-image.png
-      |--vector-format.svg
-      |--folder
-         |--some-file.gif
 ```
 
 ### Legacy
